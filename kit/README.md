@@ -22,3 +22,8 @@ Long video (once a week)
 
 Publishing (only after the owner says yes to that video)
 - Commit the mp4 to `shorts/` or `long/` as `YYYY-MM-DD-topic.mp4`, push to main, and give Metricool the raw.githubusercontent.com link.
+
+Mascot name (open since 28 Dec 2026)
+- The mascot has no name yet: viewers choose it. Do not give it a name in any video, title or comment.
+- In about one video out of three, ask for name ideas, either as the closing question or as the first comment (for example "Our little robot needs a name. Ideas? 👇"). In the other videos the question is about the hype itself.
+- The owner decides when there are enough good ideas. Once a name is chosen, replace this section with it.
