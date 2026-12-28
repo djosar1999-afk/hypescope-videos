@@ -1,0 +1,51 @@
+{
+ "bpm": 108,
+ "roots": [
+  38,
+  46,
+  41,
+  36
+ ],
+ "lines": [
+  [
+   "hook",
+   "Tonight at midnight, people will be sitting under a table.",
+   null
+  ],
+  [
+   "clock",
+   "With twelve grapes. It's a Spanish tradition. One grape for every bell, for twelve months of luck.",
+   "With 12 grapes. It's a Spanish tradition. One grape for every bell, for 12 months of luck."
+  ],
+  [
+   "farm",
+   "It got huge in 1909, when farmers had way too many grapes to sell.",
+   null
+  ],
+  [
+   "love",
+   "Then TikTok moved it under the table. Now, it's supposed to bring you love.",
+   null
+  ],
+  [
+   "take",
+   "My take? It's cheap, it's silly, and it beats making resolutions.",
+   null
+  ],
+  [
+   "gauge",
+   "Hype score? Eight out of ten.",
+   "HypeScore? 8 out of 10."
+  ],
+  [
+   "safe",
+   "Just chew slowly. And cut them lengthwise for little kids.",
+   null
+  ],
+  [
+   "cta",
+   "So, are you going under the table tonight?",
+   null
+  ]
+ ]
+}

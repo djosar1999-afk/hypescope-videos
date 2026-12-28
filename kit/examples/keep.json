@@ -1,0 +1,41 @@
+{
+ "bpm": 124,
+ "roots": [
+  45,
+  41,
+  48,
+  43
+ ],
+ "lines": [
+  [
+   "hook",
+   "It's 2027! So which hypes are we leaving behind?",
+   null
+  ],
+  [
+   "bucket",
+   "Forty dollar popcorn buckets. It's a bucket. Leave it.",
+   "$40 popcorn buckets. It's a bucket. Leave it."
+  ],
+  [
+   "old",
+   "2026 is the new 2016. Cute. But it's been ten years. Leave it.",
+   "2026 is the new 2016. Cute. But it's been 10 years. Leave it."
+  ],
+  [
+   "squish",
+   "Squishy toys. No screen, no battery, no updates. Keep it.",
+   null
+  ],
+  [
+   "meme",
+   "And answering everything with, not really? Oh, we're keeping that one.",
+   null
+  ],
+  [
+   "cta",
+   "Your turn. What stays in 2026?",
+   null
+  ]
+ ]
+}

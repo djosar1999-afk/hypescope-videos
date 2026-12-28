@@ -1,0 +1,24 @@
+# HypeScopeTV video kit
+
+Makes 1080x1920 Shorts with an English AI voice, music, captions and the periscope mascot.
+
+1. `bash kit/setup.sh` (downloads about 0.5 GB, once per session)
+2. In a work folder outside the repo, write `NAME.json` (bpm, roots, lines: `[scene, spoken text, caption or null]`) and `NAME.py` (one function per scene). Start from `kit/examples/`.
+3. `export KIT=/path/to/kit; python3 $KIT/voice.py NAME; python3 $KIT/audio.py NAME; python3 $KIT/check_voice.py NAME`
+4. `python3 NAME.py NAME still` draws two test frames per scene in `NAME/s_XX.png`. Look at them and fix overlaps.
+5. `bash $KIT/render.sh NAME OUTPUT.mp4`
+
+House rules
+- 25 to 35 seconds, hook in the first 2 seconds, one idea per scene, 6 to 8 scenes.
+- Spell numbers out in the spoken text, use digits in the caption.
+- Keep drawings between y=250 and y=1320. Captions sit at y=1440. Below that YouTube covers the picture.
+- `bot()` is the mascot: neck, look, lid, mood, arms, tilt, colour, hat. Vary scenes, colours and structure per video.
+- Only original drawings. No film footage, logos, known characters, song lyrics or likenesses of real people.
+- Every fact needs a source found that day. Figures on screen name their source.
+- Give an opinion that follows from the facts, plus a HypeScore. Never claim to have watched, bought or tried something.
+
+Long video (once a week)
+- 1920x1080, 5 to 8 minutes, about 750 to 1100 spoken words, 5 to 7 chapters. Copy lib.py to the work folder and change W, H, the caption and brand positions, and the zoom centre. Redraw the layouts for wide format; do not stretch a Short.
+
+Publishing (only after the owner says yes to that video)
+- Commit the mp4 to `shorts/` or `long/` as `YYYY-MM-DD-topic.mp4`, push to main, and give Metricool the raw.githubusercontent.com link.

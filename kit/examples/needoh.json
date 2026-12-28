@@ -1,0 +1,51 @@
+{
+ "bpm": 116,
+ "roots": [
+  43,
+  43,
+  39,
+  41
+ ],
+ "lines": [
+  [
+   "hook",
+   "People are fighting over a six dollar squishy.",
+   "People are fighting over a $6 squishy."
+  ],
+  [
+   "what",
+   "It's called NeeDoh, and it's been around since 2017.",
+   null
+  ],
+  [
+   "grow",
+   "But this year, squishy toy sales in the US went up five hundred and twenty nine percent.",
+   "But this year, squishy toy sales in the US went up 529%."
+  ],
+  [
+   "shop",
+   "One toy shop got two hundred of them. Gone in two hours.",
+   "One toy shop got 200 of them. Gone in 2 hours."
+  ],
+  [
+   "price",
+   "Then come the resellers. One listing? Sixty one dollars, for two.",
+   "Then come the resellers. One listing? $61, for two."
+  ],
+  [
+   "take",
+   "My take? Fun toy. But I'm not standing in line for hours to squeeze something.",
+   null
+  ],
+  [
+   "gauge",
+   "Hype score? Six out of ten.",
+   "HypeScore? 6 out of 10."
+  ],
+  [
+   "cta",
+   "Would you queue for one? Be honest.",
+   null
+  ]
+ ]
+}
