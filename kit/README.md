@@ -27,3 +27,7 @@ Mascot name (open since 28 Dec 2026)
 - The mascot has no name yet: viewers choose it. Do not give it a name in any video, title or comment.
 - In about one video out of three, ask for name ideas, either as the closing question or as the first comment (for example "Our little robot needs a name. Ideas? 👇"). In the other videos the question is about the hype itself.
 - The owner decides when there are enough good ideas. Once a name is chosen, replace this section with it.
+
+Lessons from results (update when new numbers are in; early and based on few videos)
+- 29 Dec 2026: "Harry Potter" (51 s, opens with the name of the subject) got about 710 views and about 14 s per view in a day. "Not really" (33 s, opens with a joke you must already know) stalled at about 115 views after 5.5 hours, with only a few seconds per view.
+- So: within the first 2 seconds a viewer who knows nothing must see and hear what the video is about. Name the subject in the first sentence and show it in the first frame. Never open with an inside joke or with text alone; something must move from frame 1.
