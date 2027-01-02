@@ -16,6 +16,7 @@ House rules
 - Only original drawings. No film footage, logos, known characters, song lyrics or likenesses of real people.
 - Every fact needs a source found that day. Figures on screen name their source.
 - Give an opinion that follows from the facts, plus a HypeScore. Never claim to have watched, bought or tried something.
+- Owner's view (2 Jan 2027): score stricter when a product for kids pushes a subscription, and say so in the take. Example: the cheeseburger phone went from 7 to 4.
 
 Long video (once a week)
 - 1920x1080, 5 to 8 minutes, about 750 to 1100 spoken words, 5 to 7 chapters. Copy lib.py to the work folder and change W, H, the caption and brand positions, and the zoom centre. Redraw the layouts for wide format; do not stretch a Short.
